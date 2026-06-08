@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Leave Management System</title>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="hero">
+        <h1>Employee Leave Management System</h1>
+
+        <p>
+          Manage employee leave requests efficiently. Apply for leave, track
+          leave history, and maintain records through a simple and professional
+          dashboard.
+        </p>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <h2>📝 Apply Leave</h2>
+
+          <p>Submit new leave requests with start date, end date and reason.</p>
+
+          <a href="/apply" class="btn"> Apply Now </a>
+        </div>
+
+        <div class="card">
+          <h2>📋 Leave History</h2>
+
+          <p>
+            View all submitted leave applications and track records instantly.
+          </p>
+
+          <a href="/history" class="btn"> View History </a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
