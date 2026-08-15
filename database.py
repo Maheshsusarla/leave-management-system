@@ -3,8 +3,8 @@ import mysql.connector
 conn = mysql.connector.connect(
     host="localhost",
     user="root",
-    password="Mahesh@123",
-    database="leave_management"
+    password="",
+    database=""
 )
 
 cursor = conn.cursor()
